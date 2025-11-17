@@ -1,0 +1,85 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  height: 100vh;
+  background-image: url(./pexels-jplenio-1118873.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.container {
+  height: 75%;
+  width: 32%;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: lightgoldenrodyellow;
+}
+
+.temp {
+  font-size: 3em;
+  font-weight: 600;
+  font-family: "Times New Roman", Times, serif;
+  margin: 5px 0px;
+}
+
+.city {
+  font-size: 3em;
+  font-weight: 600;
+  font-family: "Times New Roman", Times, serif;
+  margin: 35px 0px;
+}
+
+.input {
+  margin-top: 5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#city {
+  font-size: large;
+  height: 30px;
+  width: 300px;
+  padding: 0.5em 1.5em;
+  border: none;
+  border-radius: 25px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+  transition: all 0.1s ease;
+}
+
+#city:hover {
+  border: 2px solid rgb(255, 185, 54);
+}
+
+#city:focus{
+  outline: none;
+}
+
+.search-btn {
+  margin: 30px;
+}
+
+#btn {
+  padding: 10px 50px;
+  border-radius: 25px;
+  border: none;
+  font-size: 20px;
+  font-weight: 500;
+  font-family: "Times New Roman", Times, serif;
+  background-color: rgb(255, 185, 54);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#btn:hover {
+  transform: translate(5px);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.6);
+}
